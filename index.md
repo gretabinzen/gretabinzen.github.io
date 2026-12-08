@@ -36,13 +36,14 @@ For the final coding assignment I chose to investigate the impact of Protected S
 
 The results of my Final Project showed species growth in 5 species and stable populations in 4 species from 2012-2025. Additionally, I saw growth in all three of my study areas with the highest growth in Tarangire NP, lowest growth in Lake Manyara NP, and medium growth in the area outside of the parks. 
 
+
 <img
-  src="Ungulate_Occrrences_by_Animal_and_Year.png" 
+  src="img/Ungulate_Occrrences_by_Animal_and_Year.png" 
   alt="Plot of Ungulate Occurrences overtime separated out by animal. "
   width="50%">
 
   <img
-  src="Ungulate_Occurrences_by_Park_and_Year.png" 
+  src="img/Ungulate_Occurrences_by_Park_and_Year.png" 
   alt="Plot of Ungulate Occurrences overtime separated out by park. "
   width="50%">
 
