@@ -55,9 +55,9 @@ I found that the highest population growth occurred in Tarangire National Park w
 While it is exciting to see such dramatic increases in population growth it is important to consider that this growth may also be tied to increases in tourism to Tanzania. Further studies should be done to try to measure correlations between tourism and visitation rates to increases in occurrence data in GBIF.  
 
 **Citations**
-Foley, C. A., & Foley, L. S. (2022). The history, status, and conservation of the elephant population in the Tarangire Ecosystem. Ecological Studies, 209–232. https://doi.org/10.1007/978-3-030-93604-4_10 
-Kiffner, C., Binzen, G., Cunningham, L., Jones, M., Spruiell, F., & Kioko, J. (2020). Wildlife population trends as indicators of protected area effectiveness in northern Tanzania. Ecological Indicators, 110, 105903. https://doi.org/10.1016/j.ecolind.2019.105903 
-Tanzania’s Wildlife Census Shows Recovery Gains Amid Growing Conservation Pressures. World Wildlife Foundation. (2026, June 25). https://www.wwf.or.tz/?58364/Tanzanias-Wildlife-Census-Shows-Recovery-Gains-Amid-Growing-Conservation-Pressures 
++ Foley, C. A., & Foley, L. S. (2022). The history, status, and conservation of the elephant population in the Tarangire Ecosystem. Ecological Studies, 209–232. https://doi.org/10.1007/978-3-030-93604-4_10 
++ Kiffner, C., Binzen, G., Cunningham, L., Jones, M., Spruiell, F., & Kioko, J. (2020). Wildlife population trends as indicators of protected area effectiveness in northern Tanzania. Ecological Indicators, 110, 105903. https://doi.org/10.1016/j.ecolind.2019.105903 
++ Tanzania’s Wildlife Census Shows Recovery Gains Amid Growing Conservation Pressures. World Wildlife Foundation. (2026, June 25). https://www.wwf.or.tz/?58364/Tanzanias-Wildlife-Census-Shows-Recovery-Gains-Amid-Growing-Conservation-Pressures 
 
 #### Climate Coding Assignment
 **Temperature Data in Montpelier, VT shows Climate Warming over the past 60 years**
