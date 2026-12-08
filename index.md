@@ -33,7 +33,7 @@ For the final coding assignment I chose to investigate the impact of Protected S
 <img
   src="img/TME_Map.png"
   alt="map of Tarangire Manyara Ecosystem"
-  width="30%">
+  width="50%">
 
 The results of my Final Project showed species growth in 5 species and stable populations in 4 species from 2012-2025. Additionally, I saw growth in all three of my study areas with the highest growth in Tarangire NP, lowest growth in Lake Manyara NP, and medium growth in the area outside of the parks. 
 
@@ -41,14 +41,14 @@ The results of my Final Project showed species growth in 5 species and stable po
 <img
   src="img/Ungulate_Occrrences_by_Animal_and_Year.png" 
   alt="Plot of Ungulate Occurrences overtime separated out by animal. "
-  width="70%">
+  width="100%">
 
 I found that of all species, Elephants showed the most significant growth. This finding is aligned with data found by the Tanzanian Wildlife Research Institute which found a 1.4x growth in elephant populations from 2014-2024 as well as conservation efforts to improve elephant conservation and eliminate poaching efforts (Tanzania's Wildlife, 2026)(Foley, 2022). Impala, Zebra, Warthog, and Waterbuck also showed increases while Grant's Gazelle, Thompson's Gazelle, Kirk's Dik-Dik, and Wildebeest populations stayed stable or showed limited declines. 
 
  <img
   src="img/Ungulate_Occurrences_by_Park_and_Year.png" 
   alt="Plot of Ungulate Occurrences overtime separated out by park. "
-  width="70%">
+  width="100%">
 
 I found that the highest population growth occurred in Tarangire National Park whereas the lowest population growth occurred in Lake-Manyara National Park. The area outside of the park had a growth rate in between the two parks. I hypothesize that the low population growth in Lake-Manyara National Park is related to land connectivity. The park is bordered by a lake on one side and by human development on the other side (Kiffner, 2020). In this area, protected status, while important did not prove to be the main contributor to species population growth overtime. 
 
