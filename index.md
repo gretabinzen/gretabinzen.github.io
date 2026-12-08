@@ -27,7 +27,8 @@ Graduation Date: May 2019.
 
 #### Final Project
 **GBIF Data from Tanzania's Tarangire-Manyara Ecosystem shows growth overtime, does not show correlation between level of protected status and level of growth**
-For the final coding assignment I chose to investigate the impact of Protected Status on Wildlife Populations in Tanzania's Tarangire-Manyara Ecosystem (TME). I am looking at population data for ten different ungulates from 2012-2025 and comparing how their populations trend overtime across two National Parks (NP) (Lake Manyara NP and Tarangire NP) as compared to the areas directly outside of the NPs. I am curious to see if high level of protected land status (as seen in the NPs) will correlate to higher wildlife population growth over time to help understand how best to conserve wildlife populations in this area. 
+
+For the final coding assignment I chose to investigate the impact of Protected Status on Wildlife Populations in Tanzania's Tarangire-Manyara Ecosystem (TME). I look at population data for ten different ungulates from 2012-2025 and compare how their populations trend overtime across two National Parks (Lake Manyara NP and Tarangire NP) as compared to the areas directly outside of the NPs. I am curious to see if high level of protected land status (as seen in the National Parks) will correlate to higher wildlife population growth over time to help understand how best to conserve wildlife populations in this area. 
 
 <img
   src="img/TME_Map.png"
@@ -42,17 +43,21 @@ The results of my Final Project showed species growth in 5 species and stable po
   alt="Plot of Ungulate Occurrences overtime separated out by animal. "
   width="70%">
 
-I found that of all species, Elephants showed the most significant growth. This finding is aligned with data found by the Tanzanian Wildlife Research Institute which found a 1.4x growth in elephant populations from 2014-2024 as well as conservation efforts to improve elephant conservation and eliminate poaching efforts. Impala, Zebra, Warthog, and Waterbuck also showed increases while Grant's Gazelle, Thompson's Gazelle, Kirk's Dik-Dik, and Wildebeest populations stayed stable or showed limited declines. 
+I found that of all species, Elephants showed the most significant growth. This finding is aligned with data found by the Tanzanian Wildlife Research Institute which found a 1.4x growth in elephant populations from 2014-2024 as well as conservation efforts to improve elephant conservation and eliminate poaching efforts (Tanzania's Wildlife, 2026)(Foley, 2022). Impala, Zebra, Warthog, and Waterbuck also showed increases while Grant's Gazelle, Thompson's Gazelle, Kirk's Dik-Dik, and Wildebeest populations stayed stable or showed limited declines. 
 
  <img
   src="img/Ungulate_Occurrences_by_Park_and_Year.png" 
   alt="Plot of Ungulate Occurrences overtime separated out by park. "
   width="70%">
 
-I found that the highest population growth occurred in Tarangire National Park whereas the lowest population growth occurred in Lake-Manyara National Park. The area outside of the park had a growth rate in between the two parks. I hypothesize that the low population growth in Lake-Manyara National Park is related to land connectivity. The park is bordered by a lake on one side and by human development on the other side. In this area, protected status, while important did not prove to be the main contributor to species population growth overtime. 
+I found that the highest population growth occurred in Tarangire National Park whereas the lowest population growth occurred in Lake-Manyara National Park. The area outside of the park had a growth rate in between the two parks. I hypothesize that the low population growth in Lake-Manyara National Park is related to land connectivity. The park is bordered by a lake on one side and by human development on the other side (Kiffner, 2020). In this area, protected status, while important did not prove to be the main contributor to species population growth overtime. 
 
 While it is exciting to see such dramatic increases in population growth it is important to consider that this growth may also be tied to increases in tourism to Tanzania. Further studies should be done to try to measure correlations between tourism and visitation rates to increases in occurrence data in GBIF.  
 
+**Citations**
+Foley, C. A., & Foley, L. S. (2022). The history, status, and conservation of the elephant population in the Tarangire Ecosystem. Ecological Studies, 209–232. https://doi.org/10.1007/978-3-030-93604-4_10 
+Kiffner, C., Binzen, G., Cunningham, L., Jones, M., Spruiell, F., & Kioko, J. (2020). Wildlife population trends as indicators of protected area effectiveness in northern Tanzania. Ecological Indicators, 110, 105903. https://doi.org/10.1016/j.ecolind.2019.105903 
+Tanzania’s Wildlife Census Shows Recovery Gains Amid Growing Conservation Pressures. World Wildlife Foundation. (2026, June 25). https://www.wwf.or.tz/?58364/Tanzanias-Wildlife-Census-Shows-Recovery-Gains-Amid-Growing-Conservation-Pressures 
 
 #### Climate Coding Assignment
 **Temperature Data in Montpelier, VT shows Climate Warming over the past 60 years**
