@@ -43,7 +43,7 @@ The results of my Final Project showed species growth in 5 species and stable po
 
   <img
   src="Ungulate_Occurrences_by_Park_and_Year.png" 
-  alt="Plot of Ungulate Occurrences overtime separated out by animal. "
+  alt="Plot of Ungulate Occurrences overtime separated out by park. "
   width="50%">
 
 #### Climate Coding Assignment
