@@ -25,6 +25,12 @@ Graduation Date: May 2019.
 + Wildlife population trends as indicators of protected area effectiveness in northern Tanzania (published in Journal of Ecological Indicators, Vol 110)
 + Managing Sustainable Tourism in New York’s Adirondack Park: A Case Study of Public Perceptions and Preferences for Reducing the Impacts of Recreation in the High Peaks Wilderness Complex (published in the Journal of Park and Recreation Administration)
 
+#### Final Project
+**GBIF Data from Tanzania's Tarangire-Manyara Ecosystem shows growth overtime, does not show correlation between level of protected status and level of growth**
+For the final coding assignment I chose to investigate the impact of Protected Status on Wildlife Populations in Tanzania's Tarangire-Manyara Ecosystem (TME). I am looking at population data for ten different ungulates from 2012-2025 and comparing how their populations trend overtime across two National Parks (NP) (Lake Manyara NP and Tarangire NP) as compared to the areas directly outside of the NPs. I am curious to see if high level of protected land status (as seen in the NPs) will correlate to higher wildlife population growth over time to help understand how best to conserve wildlife populations in this area. 
+
+
+
 #### Climate Coding Assignment
 **Temperature Data in Montpelier, VT shows Climate Warming over the past 60 years**
 
