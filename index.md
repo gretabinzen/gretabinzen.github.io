@@ -22,14 +22,29 @@ Minor in Mathematics.
 Graduation Date: May 2019. 
 
 #### Publications
-+ Wildlife population trends as indicators of protected area effectiveness in northern Tanzania (published in Journal of Ecological Indicators, Vol 110)
-+ Managing Sustainable Tourism in New York’s Adirondack Park: A Case Study of Public Perceptions and Preferences for Reducing the Impacts of Recreation in the High Peaks Wilderness Complex (published in the Journal of Park and Recreation Administration)
++ [Wildlife population trends as indicators of protected area effectiveness in northern Tanzania (published in Journal of Ecological Indicators, Vol 110)](https://www.sciencedirect.com/science/article/abs/pii/S1470160X19308982)
++ [Managing Sustainable Tourism in New York’s Adirondack Park: A Case Study of Public Perceptions and Preferences for Reducing the Impacts of Recreation in the High Peaks Wilderness Complex (published in the Journal of Park and Recreation Administration)](https://mail.js.sagamorepub.com/index.php/jpra/article/view/10523)
 
 #### Final Project
 **GBIF Data from Tanzania's Tarangire-Manyara Ecosystem shows growth overtime, does not show correlation between level of protected status and level of growth**
 For the final coding assignment I chose to investigate the impact of Protected Status on Wildlife Populations in Tanzania's Tarangire-Manyara Ecosystem (TME). I am looking at population data for ten different ungulates from 2012-2025 and comparing how their populations trend overtime across two National Parks (NP) (Lake Manyara NP and Tarangire NP) as compared to the areas directly outside of the NPs. I am curious to see if high level of protected land status (as seen in the NPs) will correlate to higher wildlife population growth over time to help understand how best to conserve wildlife populations in this area. 
 
+<img
+  src="img/TME_Map.png"
+  alt="map of Tarangire Manyara Ecosystem"
+  width="50%">
 
+The results of my Final Project showed species growth in 5 species and stable populations in 4 species from 2012-2025. Additionally, I saw growth in all three of my study areas with the highest growth in Tarangire NP, lowest growth in Lake Manyara NP, and medium growth in the area outside of the parks. 
+
+<img
+  src="Ungulate_Occrrences_by_Animal_and_Year.png" 
+  alt="Plot of Ungulate Occurrences overtime separated out by animal. "
+  width="50%">
+
+  <img
+  src="Ungulate_Occurrences_by_Park_and_Year.png" 
+  alt="Plot of Ungulate Occurrences overtime separated out by animal. "
+  width="50%">
 
 #### Climate Coding Assignment
 **Temperature Data in Montpelier, VT shows Climate Warming over the past 60 years**
